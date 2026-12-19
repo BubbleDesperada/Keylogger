@@ -1,0 +1,2 @@
+[2026-12-19T20:34:20] usuario_teste digitou: [2026-12-19T20:34:20] senha_de_exemplo_123[2026-12-19T20:34:20] 
+[2026-12-19T20:34:20] isso eh so um texto de exemplo para o teste
